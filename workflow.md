@@ -27,3 +27,9 @@ Skills supply instructions. They do not select a model. Use the active session f
 - For broad investigations, explore-codebase may use one read-only explorer. Provide a bounded question and request paths and evidence. Explore directly if unavailable.
 - For review-code, prefer one independent read-only reviewer with fresh context. The main agent verifies findings. Label a fallback self-review clearly.
 - A delegated agent never delegates again. Use read-only permissions when available. Instructions alone cannot enforce them.
+
+## Resuming long tasks
+
+When the remaining context or token budget may run out before the task is complete, save a checkpoint in the conversation while there is still room. Include the goal, approved scope and current phase, decisions and constraints, files changed, checks completed and their results, outstanding work or blockers, and the next concrete step.
+
+When resuming, read the latest checkpoint and subsequent user instructions, then inspect the relevant local files for intervening changes. Continue from the recorded step and respect any outstanding phase approval.
