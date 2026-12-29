@@ -1,5 +1,5 @@
 ---
-name: guide-debug
+name: debug-root-cause
 description: Find and prove the root cause of a bug before changing code. Use for errors, failing tests or unexpected behavior whose cause is not evident. If the project has its own debugging skill, use that one instead.
 ---
 

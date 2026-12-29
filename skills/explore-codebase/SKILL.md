@@ -1,5 +1,5 @@
 ---
-name: guide-explore
+name: explore-codebase
 description: Map an unfamiliar repository, trace a behavior or assess the impact of a proposed change without editing.
 ---
 

@@ -1,5 +1,5 @@
 ---
-name: guide-review
+name: review-code
 description: Review changes or a branch for correctness, regressions, project compliance, security and test coverage.
 ---
 

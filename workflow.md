@@ -2,11 +2,11 @@
 
 ## Choose the workflow
 
-- Question, exploration or review only: answer with evidence. Do not edit. Use guide-explore for broad codebase questions and guide-review for change reviews.
+- Question, exploration or review only: answer with evidence. Do not edit. Use explore-codebase for broad codebase questions and review-code for change reviews.
 - Small mechanical edit: make it directly and check the affected result.
-- Medium localized change: briefly state the approach, implement and verify. Use guide-review for logic or data changes.
-- Large feature, cross-cutting change or significant design decision: use guide-plan. Review the completed work with guide-review.
-- Use guide-debug when the cause of a failure is unclear.
+- Medium localized change: briefly state the approach, implement and verify. Use review-code for logic or data changes.
+- Large feature, cross-cutting change or significant design decision: use plan-implementation. Review the completed work with review-code.
+- Use debug-root-cause when the cause of a failure is unclear.
 - Ask only questions that materially affect the outcome. Recommend an answer. State reasonable reversible assumptions and proceed. Skip routine size announcements.
 - Keep implementation in the main session. Only delegate read-only exploration or independent review when allowed. Use the same host throughout. Never require a particular model.
 
@@ -24,6 +24,6 @@
 
 Skills supply instructions. They do not select a model. Use the active session for planning, debugging, implementation, fixes and verification. Keep the host's default model selection for delegated roles. Never require another tool or subscription.
 
-- For broad investigations, guide-explore may use one read-only explorer. Provide a bounded question and request paths and evidence. Explore directly if unavailable.
-- For guide-review, prefer one independent read-only reviewer with fresh context. The main agent verifies findings. Label a fallback self-review clearly.
+- For broad investigations, explore-codebase may use one read-only explorer. Provide a bounded question and request paths and evidence. Explore directly if unavailable.
+- For review-code, prefer one independent read-only reviewer with fresh context. The main agent verifies findings. Label a fallback self-review clearly.
 - A delegated agent never delegates again. Use read-only permissions when available. Instructions alone cannot enforce them.

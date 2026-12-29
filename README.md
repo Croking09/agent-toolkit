@@ -23,10 +23,10 @@ Open a fresh session in another project and ask which personal rules and skills 
 | Skill | Claude Code | Codex | Purpose |
 | --- | --- | --- | --- |
 | [caveman](skills/caveman/SKILL.md) | /caveman | $caveman | Concise chat by default. Say "stop caveman" for normal prose. |
-| [guide-plan](skills/guide-plan/SKILL.md) | /guide-plan | $guide-plan | Agree on a plan for substantial changes |
-| [guide-explore](skills/guide-explore/SKILL.md) | /guide-explore | $guide-explore | Trace behavior without edits |
-| [guide-debug](skills/guide-debug/SKILL.md) | /guide-debug | $guide-debug | Find and verify the cause of a failure |
-| [guide-review](skills/guide-review/SKILL.md) | /guide-review | $guide-review | Review changes with evidence |
+| [plan-implementation](skills/plan-implementation/SKILL.md) | /plan-implementation | $plan-implementation | Agree on a plan for substantial changes |
+| [explore-codebase](skills/explore-codebase/SKILL.md) | /explore-codebase | $explore-codebase | Trace behavior without edits |
+| [debug-root-cause](skills/debug-root-cause/SKILL.md) | /debug-root-cause | $debug-root-cause | Find and verify the cause of a failure |
+| [review-code](skills/review-code/SKILL.md) | /review-code | $review-code | Review changes with evidence |
 
 Only the core caveman skill is included. Optional hooks and alternate modes are absent.
 
@@ -69,7 +69,7 @@ $guide = Join-Path $HOME '.agent-toolkit'
 $skills = Join-Path $HOME '.claude/skills'
 New-Item -ItemType Junction -Path $guide -Target (Get-Location).Path
 New-Item -ItemType Directory -Force -Path $skills
-New-Item -ItemType Junction -Path (Join-Path $skills 'guide-plan') -Target (Join-Path $guide 'skills/guide-plan')
+New-Item -ItemType Junction -Path (Join-Path $skills 'plan-implementation') -Target (Join-Path $guide 'skills/plan-implementation')
 ```
 
 macOS or Linux:
@@ -79,7 +79,7 @@ guide="$HOME/.agent-toolkit"
 skills="$HOME/.claude/skills"
 ln -s "$PWD" "$guide"
 mkdir -p "$skills"
-ln -s "$guide/skills/guide-plan" "$skills/guide-plan"
+ln -s "$guide/skills/plan-implementation" "$skills/plan-implementation"
 ```
 
 ### 3. Add personal instructions
